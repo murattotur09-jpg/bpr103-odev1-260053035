@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim – Anteiku</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="ust-cubuk">
+        <div class="kapsayici ust-icerik">
+            <a href="index.html" class="kafe-logo">Anteiku</a>
+            <div class="ust-kontroller">
+                <button type="button" id="tema-butonu" class="tema-butonu">Koyu tema</button>
+                <button type="button" id="menu-butonu" class="menu-butonu" aria-expanded="false" aria-controls="ana-gezinme">☰ Sayfalar</button>
+            </div>
+            <nav id="ana-gezinme" class="ana-gezinme" aria-label="Ana gezinme">
+                <a href="index.html" class="">Ana Sayfa</a>
+                <a href="menu.html" class="">Menü (<span id="sepet-sayac">0</span>)</a>
+                <a href="hakkimizda.html" class="">Hakkımızda</a>
+                <a href="iletisim.html" class="aktif">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kapsayici bolum">
+        <h1>İletişim ve Masa Ayırtma</h1>
+
+        <div class="iletisim-duzen">
+            <section class="iletisim-bilgi-karti">
+                <h2>İletişim Bilgileri</h2>
+                <p><strong>Adres:</strong> Güller Pınarı Mah. Ahmet Tokuş Blv. No: 42, Alanya / Antalya</p>
+                <p><strong>Telefon:</strong> +90 (242) 555 01 99</p>
+                <p><strong>Çalışma Saatleri:</strong> Her gün 08:00 – 23:00</p>
+                <p><strong>E-posta:</strong> <a href="mailto:merhaba@anteikukahve.com" class="metin-baglanti">merhaba@anteikukahve.com</a></p>
+            </section>
+
+            <section class="form-alani">
+                <h2>Masa Ayırtma Formu</h2>
+
+                <ul id="hata-listesi" class="hata-listesi" aria-live="polite"></ul>
+
+                <form id="rezervasyon-formu" class="rezervasyon-formu">
+                    <div class="form-grubu">
+                        <label for="ad-soyad">Ad Soyad</label>
+                        <input type="text" id="ad-soyad" name="adSoyad" required placeholder="Örn. Ayşe Yılmaz">
+                    </div>
+
+                    <div class="form-grubu">
+                        <label for="eposta">E-posta</label>
+                        <input type="email" id="eposta" name="eposta" required placeholder="ornek@eposta.com">
+                    </div>
+
+                    <div class="form-ikili">
+                        <div class="form-grubu">
+                            <label for="tarih">Tarih</label>
+                            <input type="date" id="tarih" name="tarih" required>
+                        </div>
+
+                        <div class="form-grubu">
+                            <label for="kisi-sayisi">Kişi Sayısı</label>
+                            <input type="number" id="kisi-sayisi" name="kisiSayisi" min="1" max="12" required placeholder="1 - 12">
+                        </div>
+                    </div>
+
+                    <div class="form-grubu">
+                        <label for="not-alani">Not (İsteğe bağlı)</label>
+                        <textarea id="not-alani" name="not" rows="3" placeholder="Pencere kenarı, bebek sandalyesi vb."></textarea>
+                        <p id="karakter-sayaci" class="karakter-sayaci">0 / 200</p>
+                    </div>
+
+                    <div class="form-onay">
+                        <input type="checkbox" id="onay-kutusu" name="onay" required>
+                        <label for="onay-kutusu">Kişisel verilerimin rezervasyon için kullanılmasını kabul ediyorum.</label>
+                    </div>
+
+                    <button type="submit" class="buton birincil-buton">Masa Ayırt</button>
+                </form>
+
+                <p id="onay-mesaji" class="onay-mesaji" aria-live="polite"></p>
+            </section>
+        </div>
+
+        <section class="bolum-ust-bosluk">
+            <h2>Son taleplerim</h2>
+            <div id="son-talepler-listesi" class="talepler-listesi"></div>
+        </section>
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="kapsayici alt-icerik">
+            <div class="alt-bilgiler">
+                <p><strong>Anteiku Kahve</strong> — Güller Pınarı Mah. Ahmet Tokuş Blv. No: 42, Alanya / Antalya</p>
+                <p>Çalışma Saatleri: Her gün 08:00 – 23:00</p>
+            </div>
+            <p class="kimlik-satiri">BPR103 Ödev 1 | Murat Totur | 260053035</p>
+        </div>
+    </footer>
+    <script type="module" src="js/iletisim.js"></script>
+</body>
+</html>
