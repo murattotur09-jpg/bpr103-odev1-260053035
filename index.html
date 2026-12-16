@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Sayfa – Anteiku</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="ust-cubuk">
+        <div class="kapsayici ust-icerik">
+            <a href="index.html" class="kafe-logo">Anteiku</a>
+            <div class="ust-kontroller">
+                <button type="button" id="tema-butonu" class="tema-butonu">Koyu tema</button>
+                <button type="button" id="menu-butonu" class="menu-butonu" aria-expanded="false" aria-controls="ana-gezinme">☰ Sayfalar</button>
+            </div>
+            <nav id="ana-gezinme" class="ana-gezinme" aria-label="Ana gezinme">
+                <a href="index.html" class="aktif">Ana Sayfa</a>
+                <a href="menu.html" class="">Menü (<span id="sepet-sayac">0</span>)</a>
+                <a href="hakkimizda.html" class="">Hakkımızda</a>
+                <a href="iletisim.html" class="">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="karsilama">
+            <div class="karsilama-kutu">
+                <h1>Anteiku</h1>
+                <p class="slogan">Alanya sahilinde taze kavrulmuş çekirdekler, sakin bir mola.</p>
+                <div class="karsilama-butonlar">
+                    <a href="menu.html" class="buton birincil-buton">Menüyü incele</a>
+                    <a href="iletisim.html" class="buton ikincil-buton">Masa ayırt</a>
+                </div>
+                <p id="acik-rozet" class="rozet">Saat kontrol ediliyor...</p>
+            </div>
+        </section>
+
+        <section class="bolum kapsayici">
+            <h2>Neden Biz?</h2>
+            <div class="neden-biz-izgara">
+                <article class="bilgi-karti">
+                    <h3>Nitelikli Çekirdekler</h3>
+                    <p>Haftalık olarak küçük partiler halinde kavrulan özel harman kahvelerimizi her fincanda aynı tazelikle sunuyoruz.</p>
+                </article>
+                <article class="bilgi-karti">
+                    <h3>Sahil Esintisi</h3>
+                    <p>Denize birkaç adım mesafedeki ferah terasımızda ister kitabınızı okuyun ister arkadaşlarınızla sohbet edin.</p>
+                </article>
+                <article class="bilgi-karti">
+                    <h3>Günlük Ev Yapımı Tatlılar</h3>
+                    <p>Sabahın erken saatlerinde mutfağımızda hazırlanan taze tatlılar ve sandviçlerle kahvenize eşlik ediyoruz.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="bolum kapsayici">
+            <div class="bolum-baslik-satir">
+                <h2>Günün Önerisi</h2>
+                <button type="button" id="baska-oner-buton" class="buton ikincil-buton">Başka öner</button>
+            </div>
+            <div id="gunun-onerisi-alani" class="oneri-kapsayici"></div>
+        </section>
+
+        <section class="bolum kapsayici">
+            <h2>Öne Çıkanlar</h2>
+            <div id="one-cikanlar-listesi" class="one-cikanlar-izgara"></div>
+        </section>
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="kapsayici alt-icerik">
+            <div class="alt-bilgiler">
+                <p><strong>Anteiku Kahve</strong> — Güller Pınarı Mah. Ahmet Tokuş Blv. No: 42, Alanya / Antalya</p>
+                <p>Çalışma Saatleri: Her gün 08:00 – 23:00</p>
+            </div>
+            <p class="kimlik-satiri">BPR103 Ödev 1 | Murat Totur | 260053035</p>
+        </div>
+    </footer>
+    <script type="module" src="js/anasayfa.js"></script>
+</body>
+</html>
