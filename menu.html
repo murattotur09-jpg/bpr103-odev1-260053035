@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menü – Anteiku</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="ust-cubuk">
+        <div class="kapsayici ust-icerik">
+            <a href="index.html" class="kafe-logo">Anteiku</a>
+            <div class="ust-kontroller">
+                <button type="button" id="tema-butonu" class="tema-butonu">Koyu tema</button>
+                <button type="button" id="menu-butonu" class="menu-butonu" aria-expanded="false" aria-controls="ana-gezinme">☰ Sayfalar</button>
+            </div>
+            <nav id="ana-gezinme" class="ana-gezinme" aria-label="Ana gezinme">
+                <a href="index.html" class="">Ana Sayfa</a>
+                <a href="menu.html" class="aktif">Menü (<span id="sepet-sayac">0</span>)</a>
+                <a href="hakkimizda.html" class="">Hakkımızda</a>
+                <a href="iletisim.html" class="">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kapsayici bolum">
+        <h1>Menümüz</h1>
+
+        <section class="filtre-paneli" aria-label="Menü filtreleri">
+            <div id="kategori-butonlari" class="filtre-buton-grubu">
+                <button type="button" class="filtre-butonu secili" data-kategori="tumu">Tümü</button>
+                <button type="button" class="filtre-butonu" data-kategori="kahve">Kahve</button>
+                <button type="button" class="filtre-butonu" data-kategori="soguk-icecek">Soğuk İçecek</button>
+                <button type="button" class="filtre-butonu" data-kategori="tatli">Tatlı</button>
+                <button type="button" class="filtre-butonu" data-kategori="atistirmalik">Atıştırmalık</button>
+            </div>
+
+            <div class="filtre-ikincil">
+                <button type="button" id="vejetaryen-butonu" class="filtre-butonu">Yalnızca vejetaryen</button>
+                <div class="arama-kutusu-grup">
+                    <label for="menu-arama">Menüde ara:</label>
+                    <input type="search" id="menu-arama" class="arama-girdisi" placeholder="Örn. çikolata, latte...">
+                </div>
+            </div>
+
+            <p id="ozet-satiri" class="ozet-satiri"></p>
+        </section>
+
+        <div class="menu-ve-sepet-duzen">
+            <section aria-label="Ürün listesi">
+                <h2 class="ekran-okuyucu-gizli">Ürünler</h2>
+                <div id="urun-listesi" class="urun-izgarasi"></div>
+            </section>
+
+            <aside class="sepet-paneli" aria-label="Sipariş sepeti">
+                <h2>Sepetiniz</h2>
+                <div id="sepet-icerik"></div>
+                <p id="sepet-uyari" class="uyari-metni" role="alert"></p>
+                <div class="sepet-alt">
+                    <p id="sepet-ozet" class="sepet-ozet">Toplam: 0 ürün · 0 TL</p>
+                    <button type="button" id="sepeti-bosalt-butonu" class="buton ikincil-buton tam-genislik">Sepeti boşalt</button>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="kapsayici alt-icerik">
+            <div class="alt-bilgiler">
+                <p><strong>Anteiku Kahve</strong> — Güller Pınarı Mah. Ahmet Tokuş Blv. No: 42, Alanya / Antalya</p>
+                <p>Çalışma Saatleri: Her gün 08:00 – 23:00</p>
+            </div>
+            <p class="kimlik-satiri">BPR103 Ödev 1 | Murat Totur | 260053035</p>
+        </div>
+    </footer>
+    <script type="module" src="js/menu.js"></script>
+</body>
+</html>
