@@ -9,9 +9,9 @@
 - Öğrenci Adı Soyadı: Murat Totur
 - Öğrenci No: 260053035
 - Program: Bilgisayar Programcılığı
-- GitHub Kullanıcı Adı: [GITHUB_KULLANICI_ADINIZ]
-- GitHub Repo Linki: https://github.com/[GITHUB_KULLANICI_ADINIZ]/bpr103-odev1-260053035
-- Yayın Adresi: https://[GITHUB_KULLANICI_ADINIZ].github.io/bpr103-odev1-260053035/
+- GitHub Kullanıcı Adı: murattotur09-jpg
+- GitHub Repo Linki: https://github.com/murattotur09-jpg/bpr103-odev1-260053035
+- Yayın Adresi: https://murattotur09-jpg.github.io/bpr103-odev1-260053035/
 
 ## Kafe Hakkında
 
@@ -19,8 +19,8 @@
 
 ## Ekran Görüntüleri
 
-![Ana Sayfa Geniş Ekran](ekran-goruntuleri/anasayfa-1280.png)
-![Ana Sayfa Telefon Görünümü](ekran-goruntuleri/anasayfa-375.png)
+[ekran-goruntuleri/anasayfa-1280.png]
+[ekran-goruntuleri/anasayfa-375.png]
 
 ## Özellikler
 
@@ -40,4 +40,4 @@
 ## Kaynaklar ve Lisanslar
 
 - **Playfair Display & Nunito Yazı Tipleri:** Google Fonts (`https://fonts.google.com`) – SIL Open Font License (OFL).
-- **Görseller:** Proje içi özel oluşturulmuş görseller (kendi görsellerim / Unsplash & Pexels üzerinden eklenecek lisanslı görseller için kaynak bilgilerini buraya güncelleyiniz).
+- **Görseller:** Proje içi özel oluşturulmuş görseller (telifsiz / kendi tasarımım).
